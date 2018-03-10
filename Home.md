@@ -1,6 +1,9 @@
-Proyecto Oxyplus
+**# Proyecto IQ Administration Web**
 
-El proyecto es una aplicación web diseñada para que el usuario pueda comunicarse con el equipo Oxyplus. El proyecto consta de diferentes perfiles de usuario.  
+
+El proyecto IQ Administración Web, es una aplicación web diseñada para que un usuario pueda comunicarse con un equipo sensor de gases (02, CO2, temperatura y humedad relativa), el que a su vez se comunica con un sistema de generación de oxígeno suplementario, para controlar y monitorear la inyección de este gas en un recinto cerrado. 
+
+El proyecto consta de diferentes perfiles de usuario.  
 
 El desarrollo Front-End del proyecto abarca los siguiente aspectos:
 * WireFrame y Mockups : Acá se encuentra toda la información relacionada con el diseño gráfico del proyecto.
